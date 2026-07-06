@@ -1,4 +1,4 @@
-//call by value
+//call by value ... eigula error finding e ashbe
 #include<stdio.h>
 
 void addOne(int a)
